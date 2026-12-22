@@ -20,9 +20,6 @@
       "title": "Advisory Committee Codes",
       "type": "array",
       "description": "Optional FDA advisory committee 2-letter codes (e.g. CV=Cardiovascular, OR=Orthopedic, NE=Neurology, OP=Ophthalmic, CH=Clinical Chemistry, MI=Microbiology, GU=Gastroenterology/Urology).",
-      "items": {
-        "type": "string"
-      },
       "editor": "stringList",
       "prefill": []
     },
@@ -30,9 +27,6 @@
       "title": "Decision Codes",
       "type": "array",
       "description": "Optional FDA decision codes (e.g. APPR=Approved, DENY=Denied, WTDR=Withdrawn).",
-      "items": {
-        "type": "string"
-      },
       "editor": "stringList",
       "prefill": []
     },
@@ -40,9 +34,6 @@
       "title": "Applicant US States",
       "type": "array",
       "description": "Optional 2-letter US state codes for applicant headquarters (e.g. CA, MN, MA, TX).",
-      "items": {
-        "type": "string"
-      },
       "editor": "stringList",
       "prefill": []
     },
@@ -50,9 +41,6 @@
       "title": "Keywords",
       "type": "array",
       "description": "Optional case-insensitive keywords matched against applicant, trade name, generic name, advisory committee, supplement reason, and approval statement.",
-      "items": {
-        "type": "string"
-      },
       "editor": "stringList",
       "prefill": []
     },
@@ -68,7 +56,8 @@
       "description": "Maximum total PMA decisions to emit (1 to 1000).",
       "default": 60,
       "minimum": 1,
-      "maximum": 1000
+      "maximum": 1000,
+      "editor": "number"
     }
   }
 }
