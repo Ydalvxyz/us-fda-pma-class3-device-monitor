@@ -12,11 +12,7 @@
         "supplement"
       ],
       "items": {
-        "type": "string",
-        "enum": [
-          "original",
-          "supplement"
-        ]
+        "type": "string"
       },
       "editor": "select"
     },
