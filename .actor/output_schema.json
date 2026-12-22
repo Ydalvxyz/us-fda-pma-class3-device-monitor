@@ -1,0 +1,19 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "US FDA PMA Class III Medical Device Monitor Output",
+  "description": "Normalized FDA Class III PMA decisions and run summary metrics.",
+  "properties": {
+    "dataset": {
+      "type": "string",
+      "title": "PMA Decisions Dataset",
+      "description": "Dataset containing normalized US FDA PMA original approvals and supplements.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "runSummary": {
+      "type": "string",
+      "title": "Run Summary",
+      "description": "JSON summary of fetched count, emitted count, and applied filters.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/RUN_SUMMARY"
+    }
+  }
+}

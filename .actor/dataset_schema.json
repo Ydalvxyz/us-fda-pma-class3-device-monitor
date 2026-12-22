@@ -1,0 +1,246 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "additionalProperties": true,
+    "required": [
+      "recordId",
+      "source",
+      "pmaNumber",
+      "recordType",
+      "applicant",
+      "decisionCode",
+      "decisionDate",
+      "sourceUrl",
+      "scrapedAt"
+    ],
+    "properties": {
+      "recordId": {
+        "type": "string"
+      },
+      "source": {
+        "type": "string"
+      },
+      "pmaNumber": {
+        "type": "string"
+      },
+      "supplementNumber": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "recordType": {
+        "type": "string",
+        "enum": [
+          "original",
+          "supplement"
+        ]
+      },
+      "applicant": {
+        "type": "string"
+      },
+      "applicantAddress": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "applicantCity": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "applicantState": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "applicantZip": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "tradeName": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "genericName": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "productCode": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "deviceClass": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "advisoryCommitteeCode": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "advisoryCommitteeName": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "supplementType": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "supplementReason": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "expeditedReview": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "decisionCode": {
+        "type": "string"
+      },
+      "dateReceived": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "decisionDate": {
+        "type": "string"
+      },
+      "reviewDays": {
+        "type": [
+          "integer",
+          "null"
+        ]
+      },
+      "docketNumber": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "approvalOrderStatement": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "feiNumbers": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "registrationNumbers": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "sourceUrl": {
+        "type": "string"
+      },
+      "scrapedAt": {
+        "type": "string"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "FDA PMA Decisions Overview",
+      "transformation": {
+        "fields": [
+          "decisionDate",
+          "pmaNumber",
+          "supplementNumber",
+          "recordType",
+          "applicant",
+          "tradeName",
+          "genericName",
+          "advisoryCommitteeName",
+          "decisionCode",
+          "reviewDays",
+          "applicantState",
+          "sourceUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "decisionDate": {
+            "label": "Decision Date",
+            "format": "text"
+          },
+          "pmaNumber": {
+            "label": "PMA #",
+            "format": "text"
+          },
+          "supplementNumber": {
+            "label": "Supp #",
+            "format": "text"
+          },
+          "recordType": {
+            "label": "Type",
+            "format": "text"
+          },
+          "applicant": {
+            "label": "Applicant",
+            "format": "text"
+          },
+          "tradeName": {
+            "label": "Trade Name",
+            "format": "text"
+          },
+          "genericName": {
+            "label": "Generic Name",
+            "format": "text"
+          },
+          "advisoryCommitteeName": {
+            "label": "Specialty",
+            "format": "text"
+          },
+          "decisionCode": {
+            "label": "Decision",
+            "format": "text"
+          },
+          "reviewDays": {
+            "label": "Review Days",
+            "format": "number"
+          },
+          "applicantState": {
+            "label": "State",
+            "format": "text"
+          },
+          "sourceUrl": {
+            "label": "FDA URL",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

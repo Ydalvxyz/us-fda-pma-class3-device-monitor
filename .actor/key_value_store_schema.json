@@ -1,0 +1,15 @@
+{
+  "actorKeyValueStoreSchemaVersion": 1,
+  "title": "US FDA PMA Monitor Key-Value Store",
+  "description": "Key-value store containing the structured RUN_SUMMARY JSON report.",
+  "collections": {
+    "runSummary": {
+      "title": "Run Summary",
+      "description": "Summary statistics for the latest PMA monitor run.",
+      "key": "RUN_SUMMARY",
+      "contentTypes": [
+        "application/json"
+      ]
+    }
+  }
+}

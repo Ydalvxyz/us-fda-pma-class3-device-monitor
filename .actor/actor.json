@@ -1,0 +1,18 @@
+{
+  "actorSpecification": 1,
+  "name": "us-fda-pma-class3-device-monitor",
+  "title": "US FDA PMA Class III Medical Device Monitor",
+  "description": "Structured US FDA Class III Medical Device Premarket Approval (PMA) original approvals, supplements, calculated review cycle days, and advisory committee decisions from the official openFDA API.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "ts-start",
+    "generatedBy": "OrbitGuard Labs"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json",
+    "keyValueStore": "./key_value_store_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}
